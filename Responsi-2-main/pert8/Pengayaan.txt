@@ -1,0 +1,29 @@
+Setelah anda menyelesaikan kode, tolong jawab pertanyaan dibawah ini ya =
+
+
+1. Apa tujuan utama adanya interface dalam pemrograman berorientasi objek, dan bagaimana interface membantu menciptakan kontrak perilaku?
+2. Mengapa interface dapat memiliki banyak implementasi, dan apa makna konseptual dari kemampuan tersebut dalam desain sistem?
+3. Apa perbedaan mendasar antara extends dan implements dalam konteks interface, jika dilihat secara konsep tanpa melihat contoh kode?
+4. Apa alasan diperkenalkannya default method dalam interface, dan bagaimana fitur ini memengaruhi keberlangsungan (compatibility) suatu sistem yang sudah berjalan?
+5. Bagaimana konsep multiple interface memperluas fleksibilitas desain tanpa menimbulkan masalah kompleksitas yang biasa muncul pada multiple inheritance?
+
+Jawaban:
+
+1. Tujuannya adalah untuk menentukan sebuah kontrak perilaku yang wajib dipenuhi oleh setiap class yang mengimplementasikannya, sehingga 
+interface membantu memastikan bahwa setiap class yang berbeda tetap memiliki metode yang sama sesuai aturan yang telah ditetapkan.
+
+2. Interface dapat memiliki banyak implementasi karena interface hanya mendefinisikan perilaku tanpa memberikan implementasi, sehingga setiap
+ class bebas menafsirkan perilaku tersebut dengan caranya sendiri secara konseptual memungkinkan sistem memiliki fleksibilitas dan memberi 
+ ruang bagi banyak variasi objek yang tetap mengikuti aturan yang sama.
+
+3. Perbedaan antara extends dan implements dalam konteks interface adalah bahwa extends digunakan untuk mewarisi struktur dari 
+parent class atau parent interface, sedangkan implements digunakan untuk menyatakan bahwa sebuah class bersedia memenuhi perilaku
+ yang ditentukan oleh interface tanpa mewarisi implementasi apapun.
+
+4. Alasan diperkenalkannya default method dalam interface adalah untuk memungkinkan penambahan fitur baru ke interface tanpa merusak
+ kompatibilitas class lama yang sudah mengimplementasikan interface tersebut, jadi sistem dapat berkembang tanpa mewajibkan
+  seluruh class lama untuk menulis ulang atau menambahkan method baru.
+
+5. Konsep multiple interface memperluas fleksibilitas desain karena sebuah class dapat mengambil kontrak perilaku dari banyak sumber 
+tanpa harus mewarisi struktur atau implementasi secara langsung, sehingga masalah kompleksitas seperti konflik pewarisan pada multiple
+ inheritance tidak terjadi karena interface tidak membawa state maupun implementasi yang dapat saling bertabrakan.
